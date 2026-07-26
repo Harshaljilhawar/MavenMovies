@@ -1,2 +1,173 @@
-# MavenMovies
-Maven Movies Data Analysis is a SQL-based project that explores a movie rental dataset to uncover actionable insights. It analyzes customer behavior, movie popularity, rental trends, and revenue patterns to support data-driven decisions. The project includes visualizations, key findings, and recommendations to optimize operations, improve inventory
+# 🎬 Maven Movies Data Analysis:  Optimizing Rentals and Customer   Engagement
+
+<p align="center">
+  <img src="images/marvenmoviepic.png" alt="maven movies" width="850">
+</p>
+
+---
+## 📌 Project Overview
+This project uses SQL to analyze the Maven Movies database, aiming to find practical insights for better business decisions. Through exploratory data analysis (EDA) and a review of the database structure, it answers key business questions. The results will reveal opportunities to enhance daily operations, optimize inventory, and refine marketing strategies to achieve data-driven growth in the movie rental business.
+
+---
+
+## 🎯 Project Aims
+
+### 🧩 Customer Understanding
+- Analyze customer behaviors and rental preferences  
+- Identify loyal and high-value customers for targeted offers  
+- Track rental frequency and engagement to improve retention  
+
+### 🎬 Movie Inventory Insights
+- Assess the catalog to categorize movies by demand and popularity  
+- Pinpoint underrepresented genres or titles for acquisition opportunities  
+- Evaluate rental pricing and trends to maximize returns  
+
+### 💵 Revenue Growth
+- Highlight top-performing movie categories and customer preferences  
+- Identify patterns in rental activity to increase overall revenue  
+- Support data-driven promotional and pricing strategies  
+
+### ⚙️ Operational Effectiveness
+- Streamline inventory management and track availability efficiently  
+- Detect underutilized or low-demand titles for optimization  
+- Provide actionable insights to improve day-to-day operations  
+
+---
+
+## 📊 Key Learnings
+- 📈 Clear view of customer rental habits and engagement patterns  
+- 🎯 Tactical recommendations for catalog expansion and curation  
+- 💰 Strategies to increase revenue via pricing, promotions, and top titles  
+- ⚡ Better inventory visibility and operational efficiency  
+- 🔍 Targeting opportunities for personalized marketing and customer rewards
+
+---
+
+## 🛠️ Tools & Technologies
+- **SQL** – extraction, transformation, and analysis  
+- **MAVENMOVIES** – relational dataset powering the analyses  
+- **Visualization tools (optional)** – Tableau, Power BI, or Python plotting libraries for charts
+
+---
+
+## 🗂️ Folder Structure
+
+MavenMovies-Data-Analysis/
+
+├─ images/ # Visualizations and charts (28 images)
+
+├─ queries/ # SQL queries used for analysis (.sql files)
+
+├─ README.md # Project documentation (this file)
+
+
+---
+## 📌 Queries & Key Outcomes
+
+1. **Customer Information**  
+   ![Customer Info](images/EMAIL_ID_LIST.png)
+
+2. **Count of Movies with Rental Rate of $0.99**  
+   ![Cheapest Rental](images/CHEAPEST_RENTALS.png)
+
+3. **Rental Rate Distribution & Movie Count**  
+   ![Total Movies per Rental Rate](images/TOTAL_NUMBER_OF_MOVIES.png)
+
+4. **Most Common Movie Rating**  
+   ![Rating Count](images/RATING_WISE_COUNT.png)
+
+5. **Most Prevalent Rating per Store**  
+   ![Rating per Store](images/TOTAL_FILMS.png)
+
+6. **List of Films by Name, Category, and Language**  
+   ![Film List](images/CATEGORY_NAME.png)
+
+7. **Movie Rental Frequency (popularity)**  
+   ![Rental Popularity](images/POPULARITY.png)
+
+8. **Top 10 Grossing Films**  
+   ![Revenue per Film](images/REVENUE_PER_MOVIE.png)
+
+9. **Highest Spending Customer**  
+   ![Most Spending Customer](images/MOST_SPENDING_CUSTOMER.png)
+
+10. **Store with Most Revenue**  
+    ![Highest Revenue Store](images/STOREID.png)
+
+11. **Monthly Rentals Count**  
+    ![Rentals Per Month](images/RENTALS_PER_MONTH.png)
+
+12. **Customers Eligible for Rewards (by phone/contact)**  
+    ![Reward Eligible Customers](images/REWARD_VIA_PHONE.png)
+
+13. **Payments from First 100 Customers**  
+    ![First 100 Customer Payments](images/PAYMENT_DETAILS_FIRST_100.png)
+
+14. **Payments Over $5 Since Jan 1, 2006**  
+    ![Payments Over $5](images/OVER_5_DOLLAR.png)
+
+15. **Payments Over $5 for Specific Customers**  
+    ![Payments Over $5](images/OLD_CUSTOMER_OVER_5$.png)
+
+16. **Films with 'Behind the Scenes' Special Feature**  
+    ![Behind the Scenes Films](images/FILMS_WITH_SPECIAL_FEATURES.png)
+
+17. **Unique Movie Ratings and Count**  
+    ![Unique Ratings](images/RATINGWISE_MOVIES.png)
+
+18. **Titles Count by Rental Duration**  
+    ![Rental Duration Count](images/RENTAL_DURATIONWISE_MOVIES.png)
+
+19. **Ratings, Movie Count, Length, and Rental Duration**  
+    ![Ratings and Rental Duration](images/COMPARE_LENGTH.png)
+
+20. **Film Count by Replacement Cost with Rental Rates**  
+    ![Replacement Cost Analysis](images/RENTAL_VS_REPLACEMENT.png)
+
+21. **Customers with Less Than 15 Rentals**  
+    ![Low Rental Customers](images/NON_LOYAL_CUSTOMERS.png)
+
+22. **Longest Films Sorted by Length and Rental Rate**  
+    ![Longest Films]()
+
+23. **Categorization of Movies by Length**  
+    ![Movies Categorized by Length](images/RENTAL_DURATIONWISE_MOVIES.png)
+
+24. **Movie Recommendations by Age Group**  
+    ![Age-Based Recommendations](images/RECOMMENDATION_SYSTEM.png)
+
+25. **Films Inventory List**  
+    ![Films in Inventory](images/FILM_INVENTORY.png)
+
+26. **Actor Movie Count**  
+    ![Actor Movie Count](images/ACTORS_NUMBER_OF_FILMS.png)
+
+27. **Number of Actors per Film**  
+    ![Actors per Title](images/ACTORS_NUMBER_OF_FILMS.png)
+
+28. **List of Staff and Advisors**  
+    ![Staff and Advisors](images/CONFERENCE_LIST.png)
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- MySQL (or compatible RDBMS)  
+- `MAVENMOVIES` SQL dump or database access
+
+
+## 🙌 Acknowledgements
+
+This project was inspired by the Maven Analytics community.
+
+Special thanks to open-source contributors and SQL learning resources.
+
+Gratitude to data-driven decision making itself—transforming raw information into actionable insights.
+
+---
+## 🚀 Future Improvements
+
+* Expand with Python/Pandas analysis for deeper exploration
+* Build an interactive dashboard (Tableau / Power BI)
+* Add predictive analytics for customer retention and movie popularity
